@@ -2,7 +2,7 @@
   "name": "Finanza Personale",
   "short_name": "Finanza",
   "description": "Personal Finance Manager · Partita IVA · Italy",
-  "start_url": "/",
+  "start_url": "/finanza/",
   "display": "standalone",
   "background_color": "#131829",
   "theme_color": "#131829",
